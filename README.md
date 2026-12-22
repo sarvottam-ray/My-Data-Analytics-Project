@@ -19,3 +19,7 @@ Key Learning
 
 Objective
 - To analyze store sales data and understand sales performance through Excel.
+
+##Project Dashboard
+![Store Analysis Dashboard](Vrinda-Store-dashboard.png.png)
+
